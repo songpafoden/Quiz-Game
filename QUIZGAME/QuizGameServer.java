@@ -40,7 +40,12 @@ public class QuizGameServer {
                     out.println(i+1 + ". " + QuizData.questions[i]); 
                     String clientAnswer = in.readLine();
     
-                    if (clientAnswer != null && clientAnswer.equals(QuizData.answers[i])) {
+                    if (clientAnswer == null) {
+                        return; // client disconnected
+                    }
+
+                    // Ignore case and spaces so "Data Link Layer" matches "datalinklayer"
+                    if (clientAnswer.replaceAll("\\s+", "").equalsIgnoreCase(QuizData.answers[i])) {
                         out.println("Correct!");
                         score += 10;
                     } else {

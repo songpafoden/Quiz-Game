@@ -19,6 +19,9 @@ public class QuizGameClient {
                         System.out.println("Question: " + response);
                         System.out.print("Your answer: ");
                         String answer = userInput.readLine();
+                        if (answer == null) {
+                            break; // end of input
+                        }
                         out.println(answer);
                         System.out.println(in.readLine());
                     }

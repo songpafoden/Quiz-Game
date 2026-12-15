@@ -7,7 +7,7 @@ public class QuizData {
         "What is the main protocol used by the Internet that splits data into packets?",
         "What stores data locally to remember browser history?",
         "What connectionless protocol is used primarily for broadcasting messages in a network?",
-        "What layer of the OSI model is responsible for data link procedures that provide access to the physical network? (Consider no spaces in the answer)",
+        "What layer of the OSI model frames data and controls access to the physical network? (Spaces in the answer are ignored)",
         "How many bits are used in an IPv4 address?",
         "What protocol is used for transmitting web pages over the internet?"
     };
@@ -19,7 +19,7 @@ public class QuizData {
         "tcp",      
         "cookie",   
         "udp", 
-        "linklayer",
+        "datalinklayer",
         "32", 
         "http" 
     };

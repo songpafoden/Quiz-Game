@@ -66,6 +66,7 @@ public class QuizGameClientGUI extends JFrame {
 
         } catch (IOException e) {
             e.printStackTrace();
+            submitButton.setEnabled(false);
             JOptionPane.showMessageDialog(this, "Error connecting to server.", "Connection Error", JOptionPane.ERROR_MESSAGE);
         }
     }
@@ -92,6 +93,9 @@ public class QuizGameClientGUI extends JFrame {
 
             try {
                 String feedback = in.readLine();
+                if (feedback == null) {
+                    throw new IOException("Server closed the connection.");
+                }
                 feedbackLabel.setText("Feedback: " + feedback);
                 if (feedback.equals("Correct!")) {
                     score += 10;
@@ -107,6 +111,7 @@ public class QuizGameClientGUI extends JFrame {
 
             } catch (IOException ex) {
                 ex.printStackTrace();
+                submitButton.setEnabled(false);
                 JOptionPane.showMessageDialog(QuizGameClientGUI.this, "Error reading from server.", "Connection Error", JOptionPane.ERROR_MESSAGE);
             }
         }
