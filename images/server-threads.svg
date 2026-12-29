@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 512" role="img" aria-label="One server, up to 20 games at once" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>One server, up to 20 games at once</title><style>.t{font-size:20px;font-weight:700;fill:#191919}.b{font-size:15px;font-weight:600;fill:#191919}.s{font-size:13px;fill:#666}.w{font-size:15px;font-weight:600;fill:#fff}.ws{font-size:13px;fill:#fff}.x{fill:#fff;stroke:#c2c2c2;stroke-width:1.5}.d{fill:#fff3ec;stroke:#f47230;stroke-width:1.5}.a{fill:none;stroke:#666;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.z{stroke-dasharray:5 5}.m{font-size:14px;font-family:Consolas,Menlo,monospace;fill:#191919}</style><rect width="900" height="512" rx="14" fill="#fff" stroke="#e7e7e7"/>
+<text x="24" y="38" class="t">One server, up to 20 games at once</text>
+<text x="24" y="60" class="s">Every player gets a thread, so a slow answer does not hold up the others</text>
+<rect x="24" y="78" width="852" height="268" rx="12" fill="#f9f9f9" stroke="#e7e7e7"/>
+<rect x="44" y="104" width="196" height="62" rx="10" class="x"/><text x="142" y="131" class="b" text-anchor="middle">Window client</text><text x="142" y="151" class="s" text-anchor="middle">QuizGameClientGUI</text>
+<rect x="44" y="180" width="196" height="62" rx="10" class="x"/><text x="142" y="207" class="b" text-anchor="middle">Console client</text><text x="142" y="227" class="s" text-anchor="middle">QuizGameClient</text>
+<rect x="44" y="256" width="196" height="62" rx="10" class="x z"/><text x="142" y="283" class="b" text-anchor="middle">Player 21</text><text x="142" y="303" class="s" text-anchor="middle">connected, but waiting</text>
+<rect x="310" y="98" width="546" height="228" rx="12" fill="#fff" stroke="#257de0" stroke-width="2"/><text x="330" y="126" class="b">QuizGameServer</text>
+<path class="a" d="M247 135H322M314 128L322 135L314 142M247 211H322M314 204L322 211L314 218"/><path class="a z" d="M247 287H322"/>
+<rect x="330" y="144" width="140" height="160" rx="10" fill="#257de0"/><text x="400" y="218" class="w" text-anchor="middle">Accept loop</text><text x="400" y="240" class="ws" text-anchor="middle">port 9999</text>
+<path class="a" d="M478 224H506M498 217L506 224L498 231"/>
+<text x="596" y="158" class="b" text-anchor="middle">20 threads</text>
+<rect x="518" y="170" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="550" y="170" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="582" y="170" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="614" y="170" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="646" y="170" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="518" y="200" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="550" y="200" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="582" y="200" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="614" y="200" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="646" y="200" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="518" y="230" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="550" y="230" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="582" y="230" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="614" y="230" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="646" y="230" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="518" y="260" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="550" y="260" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="582" y="260" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="614" y="260" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<rect x="646" y="260" width="28" height="26" rx="5" fill="#b6d5f8"/>
+<text x="596" y="308" class="s" text-anchor="middle">one per player</text>
+<path class="a" d="M716 224H688M696 217L688 224L696 231"/>
+<rect x="724" y="184" width="116" height="80" rx="10" class="d"/><text x="782" y="219" class="b" text-anchor="middle">QuizData</text><text x="782" y="241" class="s" text-anchor="middle">10 questions</text>
+<text x="24" y="378" class="b">What this structure gives you</text>
+<rect x="24" y="392" width="274" height="96" rx="10" class="x"/><text x="40" y="419" class="b">Players do not wait in turn</text><text x="40" y="442" class="s">Up to 20 games run side by side,</text><text x="40" y="461" class="s">each at its own pace</text>
+<rect x="313" y="392" width="274" height="96" rx="10" class="x"/><text x="329" y="419" class="b">Two clients, one server</text><text x="329" y="442" class="s">Messages are plain lines of text,</text><text x="329" y="461" class="s">so both clients use the same server</text>
+<rect x="602" y="392" width="274" height="96" rx="10" class="d"/><text x="618" y="419" class="b">Questions in one file</text><text x="618" y="442" class="s">Edit QuizData.java to make</text><text x="618" y="461" class="s">your own quiz</text>
+</svg>
