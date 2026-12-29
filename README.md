@@ -2,6 +2,8 @@
 
 A network quiz game built with Java sockets. The server sends ten networking questions one by one and grades each answer. Every correct answer is worth 10 points.
 
+<img src="images/game-window.png" width="486" alt="The game window at question 9: score 80, the typed answer 32, and the feedback Correct">
+
 ## 🧩 How it fits together
 
 <img src="images/server-threads.svg" width="100%" alt="Clients connect to the server on port 9999. The accept loop hands each player to one of 20 threads, which read the questions from QuizData. Player 21 waits">
