@@ -2,7 +2,7 @@
 
 A network quiz game built with Java sockets. The server sends ten networking questions one by one and grades each answer. Every correct answer is worth 10 points.
 
-<img src="images/game-window.png" width="486" alt="The game window at question 9: score 80, the typed answer 32, and the feedback Correct">
+<p align="center"><img src="images/game-window.png" width="340" alt="The game window at question 9: score 80, the typed answer 32, and the feedback Correct"></p>
 
 ## 🧩 How it fits together
 
