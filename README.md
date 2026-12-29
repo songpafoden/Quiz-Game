@@ -1,29 +1,32 @@
-# Quiz-Game
+# 🎮 Quiz Game
 
-Java 소켓으로 만든 네트워크 퀴즈 게임입니다. 서버가 네트워크 관련 문제 10개를 차례로 보내고, 클라이언트의 답을 채점합니다. 문제당 10점입니다.
+A network quiz game built with Java sockets. The server sends ten networking questions one by one and grades each answer. Every correct answer is worth 10 points.
 
-## 실행
+## ▶️ Run it
 
-JDK가 필요합니다.
+You need a JDK. Start the server:
 
 ```bash
 cd QUIZGAME
-javac *.java
+javac -encoding UTF-8 *.java
 java QuizGameServer
 ```
 
-서버를 켜 둔 채 다른 터미널에서 클라이언트를 실행합니다.
+Keep it running, then start a client in another terminal:
 
 ```bash
 cd QUIZGAME
-java QuizGameClientGUI   # 화면(Swing) 버전
-java QuizGameClient      # 콘솔 버전
+java QuizGameClientGUI   # window version (Swing)
+java QuizGameClient      # console version
 ```
 
-서버는 9999번 포트를 사용하며, 클라이언트는 같은 컴퓨터의 서버에 접속합니다. 답은 대소문자와 띄어쓰기를 구분하지 않습니다.
+The server uses port 9999, and the client connects to a server on the same computer. Answers ignore spaces and upper or lower case.
 
-## 파일
+## 📁 Files
 
-- `QuizGameServer.java`: 문제 전송과 채점 (스레드 풀로 최대 20명 동시 처리)
-- `QuizGameClientGUI.java`, `QuizGameClient.java`: 클라이언트
-- `QuizData.java`: 문제와 정답
+| File | Job |
+|---|---|
+| `QuizGameServer.java` | Sends questions and grades answers, with a thread pool for up to 20 players at once |
+| `QuizGameClientGUI.java` | Window client |
+| `QuizGameClient.java` | Console client |
+| `QuizData.java` | Questions and answers |
